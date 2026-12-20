@@ -68,7 +68,7 @@ async function loadVocabulary() {
   });
 
   try {
-    const response = await fetch("./m_vocabulary_and_article.json");
+    const response = await fetch("./morals_and_virtues_vocabulary_article.json");
     if (!response.ok) throw new Error("Could not load the JSON file.");
 
     const data = await response.json();
