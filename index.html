@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vocabulary Sentences</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <p class="eyebrow">ENGLISH VOCABULARY PRACTICE</p>
+      <h1>Example Sentences</h1>
+      <p class="intro">Read the English sentences first, then reveal the Chinese translations when needed.</p>
+      <button id="translation-toggle" class="translation-toggle" type="button" aria-pressed="false">显示全部中文翻译</button>
+    </header>
+
+    <section aria-labelledby="sentences-title">
+      <div class="section-heading">
+        <h2 id="sentences-title">Vocabulary Sentences</h2>
+        <span id="word-count" class="count"></span>
+      </div>
+      <div id="sentence-list" class="sentence-list">
+        <p class="loading">Loading sentences...</p>
+      </div>
+    </section>
+
+    <section class="article-section" aria-labelledby="article-title">
+      <div class="section-heading">
+        <h2 id="article-title">Short Article</h2>
+      </div>
+      <article class="article-card">
+        <h3 id="article-heading"></h3>
+        <p id="article-text" class="article-text"></p>
+        <div class="translation-block">
+          <h4>中文翻译</h4>
+          <p id="article-translation"></p>
+        </div>
+      </article>
+    </section>
+    <footer>Keep learning, one sentence at a time.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

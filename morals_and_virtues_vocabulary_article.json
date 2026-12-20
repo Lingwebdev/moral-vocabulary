@@ -1,0 +1,129 @@
+{
+  "vocabulary": [
+    {
+      "word": "moral",
+      "meaning": "adj. 道德的；道义的；n. 品行",
+      "sentence": "The story teaches us an important moral lesson about taking responsibility for others.",
+      "sentence_translation": "这个故事教给我们一个关于为他人承担责任的重要道德教训。"
+    },
+    {
+      "word": "virtue",
+      "meaning": "n. 高尚的道德；美德",
+      "sentence": "Kindness is an important virtue that people should practise every day.",
+      "sentence_translation": "善良是一种重要的美德，人们应该每天践行它。"
+    },
+    {
+      "word": "dilemma",
+      "meaning": "n. 进退两难的境地；困境",
+      "sentence": "The girl faced a dilemma when the student next to her fainted during the entrance examination.",
+      "sentence_translation": "在入学考试期间，旁边的学生昏倒了，这个女孩因此陷入了两难境地。"
+    },
+    {
+      "word": "precious",
+      "meaning": "adj. 珍稀的；宝贵的",
+      "sentence": "Dr Lin believed that life was precious and that every patient deserved care.",
+      "sentence_translation": "林医生认为生命是宝贵的，每一位病人都值得得到照料。"
+    },
+    {
+      "word": "entrust",
+      "meaning": "vt. 委托；交付",
+      "sentence": "Dr Lin asked herself how she could refuse the trust of people who entrusted their lives to her.",
+      "sentence_translation": "林医生问自己，面对把生命托付给她的人，她怎么能辜负他们的信任呢？"
+    },
+    {
+      "word": "majority",
+      "meaning": "n. 大部分；大多数",
+      "sentence": "Unlike the majority of girls of her time, Lin Qiaozhi chose to study medicine instead of getting married.",
+      "sentence_translation": "与她那个时代的大多数女孩不同，林巧稚选择学医，而不是结婚。"
+    },
+    {
+      "word": "complain",
+      "meaning": "vi. & vt. 抱怨；发牢骚",
+      "sentence": "Many villagers complained about the stone in the road, but nobody tried to move it.",
+      "sentence_translation": "许多村民抱怨路上的石头，却没有人试着把它搬走。"
+    },
+    {
+      "word": "respond",
+      "meaning": "vt. 回答；回复；vi. 做出反应",
+      "sentence": "When her brother complained about the tuition fees, Lin responded that she wanted to study all her life.",
+      "sentence_translation": "当哥哥抱怨学费太贵时，林巧稚回答说，她愿意一辈子学习。"
+    },
+    {
+      "word": "scholarship",
+      "meaning": "n. 奖学金",
+      "sentence": "Lin graduated from Peking Union Medical College with the Wenhai Scholarship.",
+      "sentence_translation": "林巧稚获得文海奖学金，从北京协和医学院毕业。"
+    },
+    {
+      "word": "hire",
+      "meaning": "vt. 聘任；雇用；租用；n. 租借",
+      "sentence": "After graduating, Lin became the first woman to be hired as a resident physician in the hospital's OB-GYN department.",
+      "sentence_translation": "毕业后，林巧稚成为该医院妇产科聘用的第一位女性住院医师。"
+    },
+    {
+      "word": "physician",
+      "meaning": "n. 医师；（尤指）内科医生",
+      "sentence": "Lin soon became a chief resident physician because of her excellent work.",
+      "sentence_translation": "由于工作出色，林巧稚很快成为住院总医师。"
+    },
+    {
+      "word": "colleague",
+      "meaning": "n. 同事；同僚",
+      "sentence": "Her American colleagues admired her and invited her to stay in the United States.",
+      "sentence_translation": "她的美国同事很欣赏她，并邀请她留在美国。"
+    },
+    {
+      "word": "reject",
+      "meaning": "vt. 拒绝接受；不录用",
+      "sentence": "Lin rejected the offer because she wanted to serve women and children in China.",
+      "sentence_translation": "林巧稚拒绝了这个邀请，因为她想为中国的妇女和儿童服务。"
+    },
+    {
+      "word": "appoint",
+      "meaning": "vt. 任命；委派",
+      "sentence": "In 1941, Lin was appointed director of the hospital's OB-GYN department.",
+      "sentence_translation": "1941年，林巧稚被任命为该医院妇产科主任。"
+    },
+    {
+      "word": "clinic",
+      "meaning": "n. 诊所；门诊部",
+      "sentence": "When the hospital department closed during the war, Lin opened a private clinic.",
+      "sentence_translation": "战争期间医院科室关闭后，林巧稚开办了一家私人诊所。"
+    },
+    {
+      "word": "tend",
+      "meaning": "vt. 照顾；照料；vi. 倾向",
+      "sentence": "Even after taking on important positions, Lin preferred tending patients to holding official titles.",
+      "sentence_translation": "即使担任了重要职务，林巧稚仍然更愿意照料病人，而不是追求官职。"
+    },
+    {
+      "word": "publish",
+      "meaning": "vt. 发表（作品）；出版",
+      "sentence": "Lin continued to publish medical research on the care of women and children.",
+      "sentence_translation": "林巧稚继续发表有关妇女和儿童护理的医学研究成果。"
+    },
+    {
+      "word": "staff",
+      "meaning": "n. 员工；全体职员",
+      "sentence": "Lin told the new staff that doctors should treat patients as their own sisters.",
+      "sentence_translation": "林巧稚告诉新员工，医生应该像对待自己的姐妹一样对待病人。"
+    },
+    {
+      "word": "retire",
+      "meaning": "vi. & vt. 退休；退职；退出",
+      "sentence": "Lin did not retire until the day she died.",
+      "sentence_translation": "林巧稚直到去世那天才停止工作。"
+    },
+    {
+      "word": "harm",
+      "meaning": "n. & vt. 伤害；损害",
+      "sentence": "In the fable, the young girl moved the stone because she did not want it to cause harm to anyone.",
+      "sentence_translation": "在这个寓言故事中，小女孩把石头搬开，因为她不希望它伤害任何人。"
+    }
+  ],
+  "article": {
+    "title": "Choosing Kindness and Responsibility",
+    "text": "The unit on morals and virtues reminds us that kindness and responsibility are important moral values. A person's virtue can be seen not only in great achievements but also in small acts of care. In the listening story, a girl faced a dilemma when the student sitting next to her fainted during an entrance examination. She had to make a difficult choice, because helping the student might affect her own examination. The story encourages us to remember that life is precious and that people should help one another in times of need.\n\nDr Lin Qiaozhi showed these values throughout her life. Unlike the majority of girls of her time, she chose to study medicine. When her brother began to complain about the tuition fees, she responded that she would rather remain single and study all her life. She later won the Wenhai Scholarship and was hired as a resident physician. Her colleagues in the United States admired her, but she rejected their offer to stay because she wanted to serve women and children in China. In 1941, she was appointed director of the OB-GYN department. When the department closed during the war, she opened a private clinic and continued to care for patients. She also published medical research and taught her staff to treat patients with kindness and respect. Although she held important positions, she preferred to tend patients. She did not retire until the day she died.\n\nThe fable The Stone in the Road teaches a similar lesson. Many villagers complained about the stone, but they simply walked away. A young girl, however, moved it because she did not want anyone to come to harm. Her action showed that responsibility means doing something to solve a problem instead of waiting for others. Whether we are facing a serious dilemma or an ordinary difficulty, we can choose to act with kindness. Like Dr Lin and the young girl, we should make choices that help others and make our community better.",
+    "translation": "本单元关于道德与美德的内容提醒我们，善良和责任感是重要的道德价值观。一个人的美德不仅体现在伟大的成就中，也体现在日常生活中对他人的关心之中。在听力故事中，一名女孩在入学考试期间遇到了一个两难的境地：坐在她旁边的学生突然昏倒了。她必须做出艰难的选择，因为帮助这名学生可能会影响她自己的考试。这个故事鼓励我们记住，生命是宝贵的，人们应该在他人需要帮助时互相扶持。\n\n林巧稚医生的一生体现了这些价值观。与她那个时代的大多数女孩不同，她选择了学医。当哥哥开始抱怨学费太贵时，她回答说，她宁愿保持单身，也要终身学习。后来，她获得了文海奖学金，并被聘为住院医师。她在美国的同事很欣赏她，但她拒绝了留在美国的邀请，因为她想为中国的妇女和儿童服务。1941年，她被任命为妇产科主任。战争期间，科室关闭后，她开办了一家私人诊所，继续照料病人。她还发表医学研究成果，并教导员工要善良、尊重地对待病人。尽管担任过重要职务，她更愿意照料病人。直到去世那天，她才停止工作。\n\n寓言《路上的石头》也传达了类似的道理。许多村民抱怨路上的石头，却只是转身离开。然而，一个小女孩把石头搬开了，因为她不希望任何人受到伤害。她的行为表明，责任意味着主动解决问题，而不是等待别人去做。无论我们面对的是严重的困境，还是普通的困难，都可以选择以善良的态度采取行动。我们应该像林医生和小女孩一样，做出能够帮助他人、让社区变得更美好的选择。"
+  }
+}
